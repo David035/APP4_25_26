@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">APP4_25_26</string>
+    <string name="student_name">David Saltiveri Civit</string>
+    <string name="hint_num1">Introdueix numero 1</string>
+    <string name="hint_num2">Introdueix numero 2</string>
+    <string name="section_operations">Selecciona operacions</string>
+    <string name="op_sum">a) Suma (+)</string>
+    <string name="op_sub">b) Resta (-)</string>
+    <string name="op_mul">c) Multiplicacio (*)</string>
+    <string name="op_div">d) Divisio (/)</string>
+    <string name="op_pow">e) Potencia (^)</string>
+    <string name="op_mod">f) Modul (%)</string>
+    <string name="op_comb">g) Combinacions (nCr)</string>
+    <string name="op_root">h) Arrel quadrada (numero 1)</string>
+    <string name="btn_calculate">Fer operacions</string>
+    <string name="btn_clear">Esborrar</string>
+    <string name="btn_exit">Sortir APP4</string>
+    <string name="results_title">Resultats:</string>
+    <string name="error_empty">Introdueix els dos numeros.</string>
+    <string name="error_digits">Cada numero ha de tenir com a maxim 5 digits (pot portar signe).</string>
+    <string name="error_checkbox">Marca almenys una operacio.</string>
+</resources>
